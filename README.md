@@ -1,0 +1,50 @@
+# Late invoice follow-up templates
+
+A five-step routine and copy-and-paste wording for chasing a late invoice politely. Plain text, no sign-up, use it with any email app.
+
+Most late invoices are not refusals. The client forgot, the invoice got lost, or someone is waiting on approval. A short, calm sequence works better than one angry email.
+
+## The routine
+
+| When | What to send |
+| --- | --- |
+| 1 day after due | Friendly nudge. Two lines. |
+| 7 days | Clear reminder, same thread. Ask for a payment date. |
+| 14 days | Ask for a specific date. Write down any promise. |
+| 21 days | State the next step, only what your contract already says. |
+| 30+ days | Final notice plus a phone call. Decide in advance when you escalate. |
+
+## Templates
+
+### Day 1: friendly nudge
+
+> Hi [Name], a quick note that invoice [#] for [amount] was due on [date]. I've attached it again in case it got buried. Here is how to pay: [details]. Thanks!
+
+### Day 7: clear reminder
+
+> Hi [Name], following up on invoice [#] for [amount], now 7 days past due. Could you confirm the date I should expect payment? Happy to resend anything you need.
+
+### Day 14: ask for a date
+
+> Hi [Name], invoice [#] is now two weeks overdue. Can you tell me the exact date it will be paid? If something is blocking it on your side, let me know and I'll help sort it out.
+
+### Day 21: next step
+
+> Hi [Name], I haven't received payment for invoice [#] ([amount], due [date]). Under the terms we agreed, [what your contract says]. I'd rather settle this directly, so please reply with a payment date by [date].
+
+### Day 30+: final notice
+
+> Hi [Name], this is a final reminder about invoice [#] for [amount], now [N] days overdue. Please pay by [date] or call me to arrange a plan. After that date I will [your next step].
+
+## Keep a simple log
+
+For every unpaid invoice, write down: client, amount, days overdue, last message sent, promised pay date. Chase the most overdue first. That habit saves more time than any wording.
+
+## Optional: a tool for the log
+
+I built **Get Paid**, an offline, English-only, single-file tool that shows a daily "who to chase" list (most overdue first) with reminder wording to copy. It does not create invoices, take payments or send emails for you. $49.99 one time.
+
+- Checkout (Whop): https://whop.com/the-super-employee-store/get-paid-daily-collections-manager/
+- 23-second demo (cartoon illustrations, not product screens): https://youtu.be/HOBXNndmz18
+
+The templates above are free to use with or without the tool. Not legal advice.
