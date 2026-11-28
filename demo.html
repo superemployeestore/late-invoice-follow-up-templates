@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Try the late invoice follow-up list: free interactive demo (sample data)</title>
+<meta name="description" content="Interactive demo of a late-invoice follow-up tracker: overdue list, payment promises and reminder wording. Sample data only. Made by the creators of Get Paid.">
+<style>
+body{font-family:system-ui,Arial,sans-serif;max-width:860px;margin:0 auto;padding:16px;color:#1b2a24;line-height:1.45}
+.note{background:#fff7e0;border:1px solid #e6c866;padding:10px 12px;border-radius:8px;font-size:14px}
+table{width:100%;border-collapse:collapse;margin:12px 0}th,td{text-align:left;padding:8px;border-bottom:1px solid #dde;font-size:14px}
+.late{color:#b3261e;font-weight:600}.broken{background:#fdecea}
+button{background:#0f7a55;color:#fff;border:0;border-radius:6px;padding:7px 11px;cursor:pointer;margin:2px}
+button.alt{background:#dfe8e3;color:#1b2a24}
+textarea{width:100%;height:150px;font:14px system-ui;padding:8px;box-sizing:border-box}
+.cta{display:inline-block;background:#0f7a55;color:#fff;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:600}
+.cols{display:flex;gap:16px;flex-wrap:wrap}.cols>div{flex:1;min-width:260px}
+</style></head><body>
+<h1>Try it first: late invoice follow-up list</h1>
+<p class="note"><b>This is a demo with made-up sample data.</b> It is not the product and nothing here is saved or sent. The real tool, <b>Get Paid</b>, is a separate offline file you buy once.</p>
+<h2>1. Who to chase today</h2>
+<p>Broken promises first, then most overdue. Click "Log a promise" to see how the list changes.</p>
+<table id="t"><thead><tr><th>Client</th><th>Amount</th><th>Days overdue</th><th>Promise</th><th></th></tr></thead><tbody></tbody></table>
+<h2>2. Reminder wording you edit and send yourself</h2>
+<div class="cols"><div>
+<p>Pick a client and a stage:</p>
+<select id="who"></select>
+<select id="stage"><option value="1">Stage 1: friendly nudge</option><option value="2">Stage 2: clear reminder</option><option value="3">Stage 3: ask for a date</option></select>
+</div><div><textarea id="msg" aria-label="Reminder text"></textarea><p style="font-size:13px">In the real tool you also copy the text and send it from your own email. It does not send anything for you.</p></div></div>
+<h2>Who it is for</h2>
+<ul><li>Anyone who already sends invoices (from a spreadsheet or any app) and needs a clear list of who is late and what to say next.</li><li>People who prefer one offline file, no account, paid once.</li></ul>
+<h2>Who it is not for</h2>
+<ul><li>You want invoices created for you, card payments, or automatic sending. Get Paid does none of these.</li><li>You need a non-English interface. It is English only.</li></ul>
+<p><a class="cta" href="https://whop.com/the-super-employee-store/get-paid-daily-collections-manager/">Get Paid on Whop, $49.99 one-time</a></p>
+<p style="font-size:13px">Disclosure: this page is published by the maker of Get Paid. See also the <a href="compare.html">honest comparison</a> and the <a href="https://github.com/superemployeestore/late-invoice-follow-up-templates">free templates</a>.</p>
+<script>
+var D=[{c:"Acme Studio",a:1200,d:12,p:"Said Friday, missed",b:1},{c:"Jordan Lee",a:450,d:3,p:"",b:0},{c:"Northwind Cafe",a:780,d:21,p:"",b:0},{c:"Blue Door Design",a:300,d:7,p:"Pays on the 5th",b:0}];
+function sorted(){return D.slice().sort(function(x,y){return (y.b-x.b)||(y.d-x.d)})}
+function draw(){var tb=document.querySelector("#t tbody");tb.innerHTML="";sorted().forEach(function(r){var tr=document.createElement("tr");if(r.b)tr.className="broken";
+tr.innerHTML="<td>"+r.c+"</td><td>$"+r.a+"</td><td class='late'>"+r.d+"</td><td>"+(r.p||"none")+"</td>";var td=document.createElement("td");var bt=document.createElement("button");bt.className="alt";bt.textContent="Log a promise";bt.onclick=function(){r.p="Promised in 3 days";r.b=0;draw()};td.appendChild(bt);var b2=document.createElement("button");b2.className="alt";b2.textContent="Mark broken";b2.onclick=function(){r.p="Promise missed";r.b=1;draw()};td.appendChild(b2);tr.appendChild(td);tb.appendChild(tr)});
+var s=document.getElementById("who"),cur=s.value;s.innerHTML="";D.forEach(function(r,i){var o=document.createElement("option");o.value=i;o.textContent=r.c;s.appendChild(o)});if(cur)s.value=cur;msg()}
+function msg(){var r=D[document.getElementById("who").value||0],st=document.getElementById("stage").value;var t={1:"Hi "+r.c+",\n\nA quick note that invoice for $"+r.a+" was due "+r.d+" days ago. If it is already on its way, thank you. If not, could you let me know when I can expect it?\n\nThanks,",2:"Hi "+r.c+",\n\nFollowing up on the invoice for $"+r.a+", now "+r.d+" days past due. Please confirm payment this week, or tell me if something is blocking it.\n\nThanks,",3:"Hi "+r.c+",\n\nThe invoice for $"+r.a+" is still unpaid after "+r.d+" days. Could you give me a specific date by which it will be paid? I will note it and check back then.\n\nThanks,"};document.getElementById("msg").value=t[st]}
+document.getElementById("who").onchange=msg;document.getElementById("stage").onchange=msg;draw();
+</script></body></html>
