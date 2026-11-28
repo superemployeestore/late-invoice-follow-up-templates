@@ -2,6 +2,8 @@
 
 A five-step routine and copy-and-paste wording for chasing a late invoice politely. Plain text, no sign-up, use it with any email app.
 
+Try it first: [free interactive demo with sample data](https://superemployeestore.github.io/late-invoice-follow-up-templates/demo.html) (a preview, not the product).
+
 Most late invoices are not refusals. The client forgot, the invoice got lost, or someone is waiting on approval. A short, calm sequence works better than one angry email.
 
 ## The routine
