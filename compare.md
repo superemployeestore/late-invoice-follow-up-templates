@@ -37,6 +37,6 @@ Three common ways to follow up on late invoices. None is best for everyone. I ma
 - Client ratings and a mark-as-paid step so the list stays true.
 - Runs offline from one HTML file. English only. Demo videos use cartoon illustrations, not product screens.
 
-$49.99, one time. Checkout on Whop: [Get Paid](https://whop.com/the-super-employee-store/get-paid-daily-collections-manager/). 23-second demo: [YouTube](https://youtu.be/HOBXNndmz18).
+$49.99, one time. Checkout on Whop: [Get Paid](https://whop.com/the-super-employee-store/get-paid-daily-collections-manager/). 23-second demo: [YouTube](https://youtu.be/HOBXNndmz18). Preview with sample data: [free interactive demo](demo.html) (not the product).
 
 *Competitor features change. Check each vendor's own pages before you decide.*
