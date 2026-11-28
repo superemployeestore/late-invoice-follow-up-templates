@@ -48,3 +48,9 @@ I built **Get Paid**, an offline, English-only, single-file tool that shows a da
 - 23-second demo (cartoon illustrations, not product screens): https://youtu.be/HOBXNndmz18
 
 The templates above are free to use with or without the tool. Not legal advice.
+
+## More
+
+- [Get Paid vs invoicing-app reminders vs free templates](https://superemployeestore.github.io/late-invoice-follow-up-templates/compare.html)
+- [Payment reminder email wording by days overdue (Gist)](https://gist.github.com/superemployeestore/ab0e84e6ff12fa868035c785173217fc)
+- [Same templates as a web page](https://superemployeestore.github.io/late-invoice-follow-up-templates/)
