@@ -62,3 +62,6 @@ The templates above are free to use with or without the tool. Not legal advice.
 
 
 <a href="https://themicrosaasdir.com/product/get-paid?ref=badge" rel="dofollow"><img src="https://themicrosaasdir.com/badge/get-paid.svg" alt="Featured on TheMicroSaaSDir" width="182" height="46"></a>
+
+
+<a href="https://thesaasdir.com/product/get-paid?ref=badge" rel="dofollow"><img src="https://thesaasdir.com/badge/get-paid.svg" alt="Featured on TheSaaSDir" width="182" height="46"></a>
