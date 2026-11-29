@@ -59,3 +59,6 @@ The templates above are free to use with or without the tool. Not legal advice.
 - [Get Paid vs invoicing-app reminders vs free templates](https://superemployeestore.github.io/late-invoice-follow-up-templates/compare.html)
 - [Payment reminder email wording by days overdue (Gist)](https://gist.github.com/superemployeestore/ab0e84e6ff12fa868035c785173217fc)
 - [Same templates as a web page](https://superemployeestore.github.io/late-invoice-follow-up-templates/)
+
+
+<a href="https://themicrosaasdir.com/product/get-paid?ref=badge" rel="dofollow"><img src="https://themicrosaasdir.com/badge/get-paid.svg" alt="Featured on TheMicroSaaSDir" width="182" height="46"></a>
