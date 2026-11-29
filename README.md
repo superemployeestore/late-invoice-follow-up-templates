@@ -1,3 +1,5 @@
+<a href="https://thelaunchfeed.com/launch/superemployeestore.github.io/late-invoice-follow-up-templates" target="_blank" title="Featured on The Launch Feed"><img src="https://thelaunchfeed.com/api/badge/featured?theme=light&site=superemployeestore.github.io%2Flate-invoice-follow-up-templates" alt="Featured on The Launch Feed" width="220" height="48" /></a>
+
 <a href="https://spotstartups.com" target="_blank"><img src="https://spotstartups.com/assets/badges/spotstartups.com_badge_light.svg" width="175" height="55" alt="Featured on Spot Startups - A Free Product Hunt Alternative" /></a>
 # Late invoice follow-up templates
 
