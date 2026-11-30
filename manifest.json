@@ -1,6 +1,6 @@
 {
-  "name": "Invoice Follow-Up Templates",
-  "short_name": "Invoice Templates",
+  "name": "Late Invoice Follow-Up Templates",
+  "short_name": "Invoice Follow-Up",
   "description": "Free invoice follow-up email templates and a demo of Get Paid, the offline daily collections manager.",
   "start_url": "./index.html",
   "scope": "./",
