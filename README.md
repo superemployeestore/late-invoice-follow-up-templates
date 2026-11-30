@@ -65,3 +65,8 @@ The templates above are free to use with or without the tool. Not legal advice.
 
 
 <a href="https://thesaasdir.com/product/get-paid?ref=badge" rel="dofollow"><img src="https://thesaasdir.com/badge/get-paid.svg" alt="Featured on TheSaaSDir" width="182" height="46"></a>
+
+
+<a href="https://affylist.com/products/superemployeestore" title="Listed on AffyList"><img src="https://affylist.com/badge/affylist-v1-light.svg" alt="Listed on AffyList" width="200" height="54"></a>
+
+<a href="https://affidex.cc/tool/get-paid" target="_blank" rel="noopener"><img src="https://affidex.cc/api/public/badge?theme=dark" alt="Featured on AffiDex" width="250" height="54" style="width:250px;height:54px" /></a>
